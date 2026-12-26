@@ -17,7 +17,7 @@ export const IMAGES = {
 
 export const HERO_SLIDES = [
   {
-    image: "/images/hero-1.jpg",
+    image: "/images/banner1.webp",
     lines: ["Interfaces That.", "Convert & Scale."],
     text: "Kashish Pahuja — crafting high-impact website UI/UX, responsive front-end experiences, and production web applications built for clarity and speed.",
     stats: [
@@ -26,7 +26,7 @@ export const HERO_SLIDES = [
     ],
   },
   {
-    image: "/images/hero-2.webp",
+    image: "/images/banner2.webp",
     lines: ["Design Craft.", "Clean Code."],
     text: "Bridging visual storytelling and front-end engineering — from landing pages and product interfaces to interactive web experiences.",
     stats: [

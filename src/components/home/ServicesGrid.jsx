@@ -2,6 +2,7 @@
 
 import {  useState } from "react";
 import FlexCarousel from "./FlexCarousel";
+import { FiArrowRight } from "react-icons/fi";
 
 const FLEX_CAROUSEL_CSS = `
 .flex-carousel {
@@ -354,27 +355,23 @@ export default function ServicesGrid() {
 
 
       
-<div className="mt-6 flex flex-wrap items-center justify-between gap-4 px-2 md:px-6">
-  <div>
-    <p className="text-xs text-ink/50">CURRENT PROJECT</p>
-    <p className="mt-1 text-sm font-semibold text-ink">
-      {currentItem.title}
-    </p>
-  </div>
-
+<div className="mt-6 px-2 text-center md:px-6">
   {currentItem.href ? (
     <a
       href={currentItem.href}
       target="_blank"
       rel="noopener noreferrer"
       onClick={(e) => e.stopPropagation()}
-      className="inline-flex items-center gap-2 rounded-full bg-brand px-6 py-3 text-xs font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-brand-deep"
+      className="text-white group inline-flex items-center gap-4 rounded-full bg-brand-deep py-1.5 pl-6 pr-1.5 text-sm font-semibold transition-colors hover:bg-brand"
     >
       Visit Website
-      <span aria-hidden="true">↗</span>
+
+      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-ink transition-transform duration-300 group-hover:translate-x-1">
+        <FiArrowRight />
+      </span>
     </a>
   ) : (
-    <span className="rounded-full border border-ink/15 px-5 py-3 text-xs text-ink/50">
+    <span className="inline-flex items-center rounded-full border border-ink/15 px-6 py-3 text-xs font-semibold text-ink/50">
       Preview Only
     </span>
   )}
